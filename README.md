@@ -1,6 +1,3 @@
-# alexhagaman.github.io
+# Personal Site
 
-Minimal, zero-backend browser tool.
-
-## Live Demo
-https://alexhagaman.github.io/alexhagaman.github.io/
+Project Demos
