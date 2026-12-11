@@ -81,7 +81,7 @@ h1 {
 
 .icon-links {
   display: flex;
-  gap: 0.65rem;
+  gap: 8px;
   align-items: center;
 }
 
