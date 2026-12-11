@@ -1,5 +1,11 @@
 :root {
+  --bg: #131314;
+  --panel: #2B2D30;
+  --panel-border: #444746;
   --ink: #333333;
+  --text: #E3E3E3;
+  --text-bright: #FFFFFF;
+  --text-muted: #C4C7C5;
   --blue-deep: #4E6AAA;
   --blue-bright: #6495ED;
   --cyan: #00BCD4;
@@ -8,7 +14,6 @@
   --orange: #FF6633;
   --gold: #FFCD33;
   --lime: #D8FF00;
-  --cream: #FFF8DC;
   font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
 }
 
@@ -16,8 +21,8 @@
 
 body {
   margin: 0;
-  background: var(--cream);
-  color: var(--ink);
+  background: var(--bg);
+  color: var(--text);
   line-height: 1.5;
 }
 
@@ -31,20 +36,21 @@ main {
   display: grid;
   grid-template-columns: repeat(10, 1fr);
   height: 6px;
-  border: 1px solid var(--ink);
+  border: 1px solid var(--panel-border);
   margin-bottom: 1.5rem;
 }
 
 h1 {
   margin: 0;
   font-size: 2rem;
+  color: var(--text-bright);
   letter-spacing: -0.02em;
 }
 
 .tagline {
   margin: 0.25rem 0 0.75rem;
   font-size: 1rem;
-  color: var(--blue-deep);
+  color: var(--text-muted);
   font-weight: 500;
 }
 
@@ -59,8 +65,9 @@ h1 {
   font-size: 0.78rem;
   font-weight: 600;
   padding: 0.2rem 0.55rem;
-  background: var(--gold);
-  border: 1px solid var(--ink);
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--gold);
   border-radius: 4px;
 }
 
@@ -71,14 +78,14 @@ h1 {
 }
 
 a {
-  color: var(--blue-deep);
+  color: var(--text);
   font-weight: 600;
   text-decoration: none;
-  border-bottom: 2px solid transparent;
+  border-bottom: 2px solid var(--blue-deep);
 }
 
 a:hover {
-  color: var(--blue-bright);
+  color: var(--text-bright);
   border-bottom-color: var(--blue-bright);
 }
 
@@ -89,8 +96,9 @@ a:hover {
 }
 
 .card {
-  background: #ffffff;
-  border: 1.5px solid var(--ink);
+  background: var(--panel);
+  color: var(--text);
+  border: 1.5px solid var(--panel-border);
   border-left-width: 6px;
   border-radius: 6px;
   padding: 1rem 1.1rem;
@@ -120,6 +128,7 @@ a:hover {
 .card h2 {
   margin: 0;
   font-size: 1.1rem;
+  color: var(--text-bright);
   font-family: ui-monospace, monospace;
 }
 
@@ -127,14 +136,16 @@ a:hover {
   font-size: 0.72rem;
   font-weight: 600;
   padding: 0.15rem 0.45rem;
-  background: var(--lime);
-  border: 1px solid var(--ink);
+  background: var(--bg);
+  color: var(--text-muted);
+  border: 1px solid var(--lime);
   border-radius: 999px;
 }
 
 .card p {
   margin: 0.6rem 0 1rem;
   font-size: 0.9rem;
+  color: var(--text);
 }
 
 .card-links {
@@ -146,14 +157,14 @@ a:hover {
 
 .card-links .launch {
   background: var(--blue-deep);
-  color: var(--cream);
+  color: var(--text-bright);
   padding: 0.28rem 0.7rem;
   border-radius: 4px;
-  border: 1px solid var(--ink);
+  border: 1px solid var(--blue-bright);
 }
 
 .card-links .launch:hover {
   background: var(--blue-bright);
-  color: var(--ink);
-  border-bottom-color: var(--ink);
+  color: var(--text-bright);
+  border-bottom-color: var(--blue-bright);
 }
