@@ -7,7 +7,84 @@
   <link rel="stylesheet" href="./src/style.css" />
 </head>
 <body>
-  <main id="app"></main>
-  <script type="module" src="./src/main.js"></script>
+  <main>
+    <header>
+      <div class="palette-bar" aria-hidden="true">
+        <span style="background:#333333"></span>
+        <span style="background:#4E6AAA"></span>
+        <span style="background:#6495ED"></span>
+        <span style="background:#00BCD4"></span>
+        <span style="background:#7FFFD4"></span>
+        <span style="background:#FF00FF"></span>
+        <span style="background:#FF6633"></span>
+        <span style="background:#FFCD33"></span>
+        <span style="background:#D8FF00"></span>
+        <span style="background:#FFF8DC"></span>
+      </div>
+      <h1>Alex Hagaman</h1>
+      <p class="tagline">
+        AI/ML Engineer &amp; Applied Data Scientist · Seattle, WA
+      </p>
+      <p class="certs">
+        <span class="badge">Databricks Certified GenAI Engineer Associate</span>
+        <span class="badge">Databricks Certified ML Engineer Professional</span>
+      </p>
+      <nav class="links">
+        <a href="https://github.com/alexhagaman">GitHub</a>
+        <a href="https://www.linkedin.com/in/david-alexander-hagaman/">LinkedIn</a>
+        <a href="mailto:dahagaman@gmail.com">Email</a>
+      </nav>
+    </header>
+
+    <section class="projects" aria-label="Projects">
+      <article class="card c-cyan">
+        <div class="card-head">
+          <h2>trace-lens</h2>
+          <span class="pill">Observability</span>
+        </div>
+        <p>Client-side LLM &amp; agent trace inspector with latency waterfalls, run-to-run diffs, and error-slice filtering.</p>
+        <div class="card-links">
+          <a class="launch" href="./trace-lens/">Launch</a>
+          <a href="https://github.com/<username>/trace-lens">Source</a>
+        </div>
+      </article>
+
+      <article class="card c-mint">
+        <div class="card-head">
+          <h2>rag-bench</h2>
+          <span class="pill">Retrieval</span>
+        </div>
+        <p>Zero-backend hybrid search debugger (BM25 + WebGPU embeddings) with chunk-overlap views and Recall@K scoring.</p>
+        <div class="card-links">
+          <a class="launch" href="./rag-bench/">Launch</a>
+          <a href="https://github.com/<username>/rag-bench">Source</a>
+        </div>
+      </article>
+
+      <article class="card c-magenta">
+        <div class="card-head">
+          <h2>schema-eval</h2>
+          <span class="pill">Evaluation</span>
+        </div>
+        <p>Drop-in JSONL/CSV workbench for structured-output validation, confusion matrices, and ECE calibration plots.</p>
+        <div class="card-links">
+          <a class="launch" href="./schema-eval/">Launch</a>
+          <a href="https://github.com/<username>/schema-eval">Source</a>
+        </div>
+      </article>
+
+      <article class="card c-orange">
+        <div class="card-head">
+          <h2>ab-rank-lab</h2>
+          <span class="pill">Experimentation</span>
+        </div>
+        <p>Interactive Bayesian/sequential A/B simulator with CUPED variance reduction and NDCG@K diversity reranking.</p>
+        <div class="card-links">
+          <a class="launch" href="./ab-rank-lab/">Launch</a>
+          <a href="https://github.com/<username>/ab-rank-lab">Source</a>
+        </div>
+      </article>
+    </section>
+  </main>
 </body>
 </html>
