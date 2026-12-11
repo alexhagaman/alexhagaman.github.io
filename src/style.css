@@ -71,10 +71,36 @@ h1 {
   border-radius: 4px;
 }
 
-.links {
+.name-row {
   display: flex;
-  gap: 1.25rem;
-  margin-bottom: 2.25rem;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.icon-links {
+  display: flex;
+  gap: 0.65rem;
+  align-items: center;
+}
+
+.icon-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: 6px;
+  transition: border-color 120ms ease, color 120ms ease;
+}
+
+.icon-links a:hover {
+  color: var(--text-bright);
+  border-color: var(--blue-bright);
 }
 
 a {
