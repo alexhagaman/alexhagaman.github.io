@@ -143,6 +143,8 @@ a:hover {
 .c-mint { border-left-color: var(--mint); }
 .c-magenta { border-left-color: var(--magenta); }
 .c-orange { border-left-color: var(--orange); }
+.c-gold { border-left-color: var(--gold); }
+.c-lime { border-left-color: var(--lime); }
 
 .card-head {
   display: flex;
