@@ -196,3 +196,19 @@ a:hover {
   color: var(--text-bright);
   border-bottom-color: var(--blue-bright);
 }
+
+.identity {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--blue-bright);
+  background: var(--panel);
+  flex-shrink: 0;
+}
