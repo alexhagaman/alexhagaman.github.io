@@ -204,8 +204,8 @@ a:hover {
 }
 
 .avatar {
-  width: 56px;
-  height: 56px;
+  width: 75px;
+  height: 75px;
   border-radius: 50%;
   object-fit: cover;
   border: 2px solid var(--blue-bright);
