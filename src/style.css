@@ -43,7 +43,7 @@ header {
   width: 100%;
   height: 6px;
   border: 1px solid var(--panel-border);
-  margin-bottom: 1.15rem;
+  margin: 0 0 1.15rem;
 }
 
 .header-split {
@@ -51,23 +51,23 @@ header {
   justify-content: center;
   align-items: center;
   gap: 1.25rem;
-  margin-bottom: 1.25rem;
+  margin-bottom: 1.1rem;
 }
 
 .avatar {
   display: block;
-  width: 88px;
-  height: 88px;
+  width: 120px;
+  height: 120px;
   border-radius: 50%;
   object-fit: cover;
   object-position: center;
-  border: 2px solid var(--blue-bright);
+  border: 1px solid var(--panel-border);
   background: var(--panel);
   flex-shrink: 0;
 }
 
 .header-info {
-  border-left: 2px solid var(--text-muted);
+  border-left: 1px solid var(--panel-border);
   padding-left: 1.25rem;
   text-align: left;
   display: flex;
@@ -124,8 +124,8 @@ h1 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 30px;
-  height: 30px;
+  width: 28px;
+  height: 28px;
   color: var(--text);
   background: var(--panel);
   border: 1px solid var(--panel-border);
