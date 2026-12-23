@@ -14,6 +14,7 @@
   --orange: #FF6633;
   --gold: #FFCD33;
   --lime: #D8FF00;
+  --cream: #FFF8DC;
   font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
 }
 
@@ -145,6 +146,9 @@ a:hover {
 .c-orange { border-left-color: var(--orange); }
 .c-gold { border-left-color: var(--gold); }
 .c-lime { border-left-color: var(--lime); }
+.c-blue-deep { border-left-color: var(--blue-deep); }
+.c-blue-bright { border-left-color: var(--blue-bright); }
+.c-cream { border-left-color: var(--cream); }
 
 .card-head {
   display: flex;
