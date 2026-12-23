@@ -236,7 +236,7 @@ a:hover {
   padding: 0.15rem 0.45rem;
   background: var(--bg);
   color: var(--text-muted);
-  border: 1px solid var(--lime);
+  border: 1px solid var(--panel-border);
   border-radius: 999px;
 }
 
