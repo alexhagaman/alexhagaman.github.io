@@ -249,6 +249,17 @@ a:hover {
   flex-shrink: 0;
 }
 
+.card-stat {
+  margin: 8px 0 0;
+  padding-right: 28px; /* clears lower-right project favicon */
+  font-size: 0.72rem;
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+  color: #c4c7c5;
+  opacity: 0.78;
+  font-variant-numeric: tabular-nums;
+}
+
 .card-links .launch {
   background: var(--blue-deep);
   color: var(--text-bright);
